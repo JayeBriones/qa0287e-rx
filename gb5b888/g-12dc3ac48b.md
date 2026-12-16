@@ -12,6 +12,7 @@ A 1930s black-and-white "rubber hose" cartoon: bouncy objects with faces, pie-cu
 5. The picture is 4:3 inside the frame with black bars (in 9:16: a 4:3 or square picture box centered, black above and below, or fill the frame but keep a rounded-corner film gate).
 ## Never
 - No color, no gradients except vignette, no modern thin lines, no 3D, no realistic anatomy.
+- Do not imitate famous cartoon characters (no Mickey-, Felix-, Bendy- or Cuphead-like mice or cats). Prefer living objects (palayok, tabo, rice cooker, parol) and original people/animals with their own shapes.
 ## Palette
 black #0C0C0C, dark grey #3C3C3C, mid #6C6C6C, light #9C9C9C, paper white #E8E6DE, sepia tint #84846C (overall multiply).
 ## Characters
@@ -27,7 +28,7 @@ Bouncy, snappy, on a musical beat: anticipation (squash), fast stretch, overshoo
 ## Text & captions
 Caption plaques with an ornate thin border and small caps serif, white on dark grey, bottom center. Title card: fat rounded display letters with outline.
 ## 9:16 layout
-Option A: a 1080x1080 film gate centered, black bars top/bottom with the caption plaque in the bottom bar. Option B: full 9:16 kitchen/stage with shelves top and floor at 75%. Keep the old-film look either way.
+Default: fill the full 1080x1920 frame (rounded-corner film gate around the edges, no big black bars): shelves and props in the top third, characters large in the middle (at least 40% of frame height), floor at about 75%, caption plaque at about 85%. Keep the old-film look.
 ## Self-check (stills at 10%, 50%, 85%)
 Black-and-white with grain/flicker? Pie eyes + gloves + hose limbs? Bouncy poses? Fix before export.
 
