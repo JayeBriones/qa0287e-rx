@@ -15,7 +15,7 @@ An 80s Japanese cel-animation look (city-pop era): neon night skies, sunset grad
 ## Palette
 night #0C0C24, violet #3C1C4C, magenta #E45484, neon pink #FF4FA0, sunset orange #F4A261, cyan accent #4FD1E0, skin #F6D3B8 with shadow #D89E86, hair violet #4B2A7A.
 ## Characters
-Teen/young adult heroes with jackets, scarves, headsets, goggles; strong silhouettes. Filipino twist: night ride on a motorbike along Roxas Boulevard, Manila skyline, jeepney lights, sunset over the bay.
+Teen/young adult heroes with jackets, scarves, headsets, goggles; strong silhouettes. For Filipino characters use warm brown/morena skin tones and black or dark-brown hair with violet/blue rim highlights (not fantasy purple hair unless the story asks). Hands are drawn with fingers and clear poses, never mitten blocks. Filipino twist: night ride on a motorbike along Roxas Boulevard, Manila skyline, jeepney lights, sunset over the bay.
 ## How to draw it in code (Canvas 2D)
 - Characters: flat base fills + one shadow shape clipped inside (offset from the light direction), dark-brown/violet outlines 3 px (not black).
 - Hair: a few big strand shapes with sine-wave sway in wind.
