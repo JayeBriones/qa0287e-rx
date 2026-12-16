@@ -10,12 +10,17 @@ A quiet hand-painted watercolor book: soft washes on warm cream paper, lots of e
 3. Thin dark-brown hand-drawn line (#5A3A2A) used sparingly for ground lines, branches and trunks.
 4. Landscapes are layered strips: far hills pale, middle hills warmer, foreground with small detailed plants/trees.
 5. A small round sun or moon painted as a flat circle with faint horizontal brush streaks.
+6. Every painted area must show real watercolor behaviour up close: uneven pigment (lighter and darker patches inside one shape), a darker dried rim, soft bleeding where two wet colors touch, and paper texture showing through. If a shape looks like a flat vector blob with a blur, it is wrong.
+7. Plants and trees are detailed (dozens of small leaf dabs, thin branching lines), like the reference, not simple ball shapes.
+## Night scenes
+Keep the cream paper as the base but lay pale indigo/blue-grey washes (#6F7FA6 to #3E4A72 at alpha .35-.6) over the sky, darker toward the top; the moon is a pale cream circle with a soft halo; warm light (lamp, parol) is a glowing yellow-orange wash that bleeds outward. Night must read as night, but never pure black.
 ## Never
-- No hard vector fills, no outlines around every shape, no saturated neon, no black backgrounds, no 3D.
+- No hard vector fills, no outlines around every shape, no saturated neon, no pure black backgrounds, no 3D.
+- No blob figures: people have painted heads, hair, clothes folds and hands, drawn with wash layers plus a few thin brown lines.
 ## Palette
 paper #ECE6D2, earth #D9A27A, terracotta sun #D9573B, sage #8FAF8A, leaf green #5D8C5A, deep green #2F6A4A, sky grey-blue #9FB3C2, brown line #5A3A2A.
 ## Characters
-Small figures (1/10 of frame), simple painted shapes without heavy outlines, soft shadows. Filipino setting: rice fields, nipa hut, coconut palms, carabao, river.
+Figures are small in wide shots (1/10 of frame); close-ups are allowed but must stay painterly (wash layers, soft edges, a few thin brown lines for eyes, hair and hands). Filipino setting: rice fields, nipa hut, coconut palms, carabao, river.
 ## How to draw it in code (Canvas 2D)
 - Wash: build a wobbly polygon, fill at alpha .25-.4 several times with slight offsets (3-6 layers), then stroke the same path with the same color at alpha .35 and width 3 to make the darker rim. Use globalCompositeOperation "multiply" so overlaps darken.
 - Granulation: overlay 3000 random dots of the wash color at alpha .05 inside the shape.
