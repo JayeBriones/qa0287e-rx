@@ -31,7 +31,7 @@ Very slow lateral drifts (left to right), elements paint themselves in (alpha gr
 ## Text & captions
 Italic serif (e.g. "Cormorant Garamond Italic") in dark brown, centered at the bottom, no box. Small caps chapter label top-left (e.g. "01 / 05").
 ## 9:16 layout
-Horizon around 55% height, sky and sun above, painted ground below, caption at about 85%. Use a lot of empty paper on top.
+Horizon around 55-60% height. The empty paper lives in the SKY (top). The lower part must be painted foreground layers all the way down (rice paddies, path, grass dabs, water, a closer bush or palm at the edge), lighter toward the bottom, never one flat colour band. Captions sit over this painted foreground at about 85%. Characters stand on the ground line large enough to read (at least 12% of frame height in wide shots).
 ## Self-check (stills at 10%, 50%, 85%)
 Soft bleeding edges with darker rims? Muted colors on cream paper? Plenty of empty space? No hard vector look? Fix before export.
 
