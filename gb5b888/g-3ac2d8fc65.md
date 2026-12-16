@@ -27,7 +27,7 @@ Gentle and storybook-like: slow pans across the page, soft zoom-ins (5-15%), cha
 ## Text & captions
 Handwritten rounded font (e.g. "Patrick Hand", "Gaegu" or similar) in navy, placed on the paper with no box. Title written like a child's book title in the top-left.
 ## 9:16 layout
-Stack the scene vertically: sky + moon/sun in the top third, house/characters in the middle, grass/ground at the lower third, captions at about 78% height. Keep everything inside a 90 px safe margin.
+Fill the WHOLE frame with the scene: sky + moon/sun in the top third, house/characters large in the middle (house at least 60% of frame width), grass/ground reaching the bottom edge. Captions sit ON the scene at about 80% height (over the grass), taking at most 15% of the height. Never leave a big empty strip of plain paper for captions. Keep text inside a 90 px safe margin.
 ## Self-check (look at stills at 10%, 50%, 85%)
 Paper visible everywhere? Hatching with gaps on every fill? Wobbly navy outlines? No gradients or 3D? If any answer is no, fix before export.
 
