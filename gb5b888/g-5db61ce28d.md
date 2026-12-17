@@ -15,7 +15,7 @@ A natural-history copperplate engraving brought to life: fine black engraved lin
 - No flat fills (except light tint), no thick cartoon outlines, no modern UI.
 ## Palette
 paper #E9DFC8, ink #1F1A14, tint ochre #C99A3A, tint blue-grey #8FA0A8.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 A "plate" of the parol: "ANG PAROL · Stella natalis" (plate titles in the video's language) with insets of the bamboo joint, the papel de hapon, the bulb; Migo and Tatay as small engraved figures in a vignette scene; a ship/plane engraved.
 ## How to draw it in code (Canvas 2D)
 - Tone fields: for each shape, generate parallel lines following its contour (offset curves) with spacing from a tone value; cross-hatch for darker areas; stipple for soft gradients.

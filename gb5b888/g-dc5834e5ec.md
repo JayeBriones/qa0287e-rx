@@ -14,7 +14,7 @@ A technical blueprint (cyanotype) sheet: white line drawings on deep blue paper,
 - No colored fills (except very faint white tints), no cartoon outlines, no other paper colors.
 ## Palette
 blue #2155A8, dark blue #173E80, line white #EAF2FF, pale blue #A9C4F0.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Objects as machines/diagrams: "The Parol" as a technical drawing with numbered parts (bamboo frame, papel de hapon, light bulb), a house cross-section, a plane trajectory, simple figure outlines in technical style.
 ## How to draw it in code (Canvas 2D)
 - Paper: gradient blue + noise + grid lines alpha .08 + 2 fold lines (light/dark pairs).

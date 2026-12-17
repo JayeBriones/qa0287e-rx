@@ -14,7 +14,7 @@ A vintage paper collage: torn paper shapes (teal, orange, mustard, cream), old e
 - No clean vector UI, no smooth gradients, no photorealistic 3D, no real brand logos.
 ## Palette
 cream #EFE6D2, teal #1E8C8C, orange #E2643A, mustard #E8B23A, black #1A1A1A, stamp red #C8303A.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Engraving-style cut-out figures (Migo, Lola, Tatay as old-print illustrations), a stamp with a parol design, an airmail envelope from Riyadh, a calendar page, a jeepney cut-out.
 ## How to draw it in code (Canvas 2D)
 - Torn edge: polygon with jagged noisy outline; draw a white fiber border by stroking a slightly larger jagged path in white, then the colored paper; drop shadow.

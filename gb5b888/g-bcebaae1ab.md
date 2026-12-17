@@ -14,7 +14,7 @@ A medieval illuminated manuscript in motion: deep ultramarine starry skies, shim
 - No realistic shading, no modern clothes rendering, no photo textures, no dark gloomy palette.
 ## Palette
 ultramarine #1E2D7A, deep blue #14205A, gold #D9A93A / #F2D27A, red #B8302E, green #3E8E4A, rose rock #C98A8A, cream #F2E6C8, white lead #FFFFFF.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Migo as a small robed figure carrying a lantern parol up a winding road, Lola at a doorway, Tatay far away across a gold-leaf sea; the parol glowing like a halo/sun; final panel with the family in a quatrefoil frame.
 ## How to draw it in code (Canvas 2D)
 - Gold: fill with a small tiled square pattern of gold tones, then add a moving diagonal glint mask (lighter composite).

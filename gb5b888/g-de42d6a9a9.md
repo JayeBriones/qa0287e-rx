@@ -15,7 +15,7 @@ A dark, cinematic documentary in moody 3D: night landscapes, a big radio dish or
 - No bright colors, no cartoon style, no busy UI.
 ## Palette
 night #07090C, blue-grey #2A3440, steel #8A97A6, white text #E6EAEE, accent warm #F2B33A (rare).
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Silhouettes only. Story: a stormy night at the port/airport, a radar/dish tracking Tatay's plane (angle readouts, a line chart of wind), a monitor inset showing the barrio's parol lighting up, the final arrival in quiet light.
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D and say so. (fog, PointLight/DirectionalLight, particles, simple models from primitives). 2D overlays drawn on a canvas layer.

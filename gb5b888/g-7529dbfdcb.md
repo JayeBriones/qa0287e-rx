@@ -14,7 +14,7 @@ A clean mechanical explainer: a precise 3D mechanism (gears, springs, wheels) in
 - No dark backgrounds, no photoreal metal, no cartoon outlines, no clutter.
 ## Palette
 bg #EFEBE4, plate #D7D3CC, mustard #E3B23C, teal #6CC0A0, lavender #7F8CE0, red #E5462E, text #2A2A2A.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 The mechanism is the hero. For a family story: a "parol machine" or clock mechanism where each system represents a family member (Tatay's gear far away, Migo's small gear, Lola's spring), turning until the light (red part) switches on at midnight.
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D (isometric/axonometric projection, depth-sorted shapes, painted shadows) and say so.

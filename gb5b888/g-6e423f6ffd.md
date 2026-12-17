@@ -14,7 +14,7 @@ Reference image: the 6-frame grid next to this file shows the target look. Match
 - No flat 2D backgrounds, no fully sharp images, no cartoon outlines, no daylight pastel palette by default, no realistic human 3D models.
 ## Palette
 night blue #0E1A2E #1F3550, sea #1B3A5C, warm lamp #FFB347 #FFD98A, fire #FF7A2A, wood #7A3E1E, stone #5C5F66, moon beam #BFD4FF.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Pixel sprites about 40-60 px tall in the low-res sprite space, with 2-3 shades; Pinoy cast (Migo with a parol, Lola with a shawl, Tatay with a balikbayan box). Settings: fishing village at night, pier, bahay kubo, church with lights, plaza with parols.
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D (isometric projection, depth-sorted shapes, painted shadows) and say so.

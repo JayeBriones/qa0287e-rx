@@ -14,7 +14,7 @@ A children's picture book drawn live in wax crayon on cream paper. Feels hand-ma
 - No 3D, no gradients, no glossy highlights, no drop shadows, no photo textures, no thick black cartoon outlines.
 ## Palette
 paper #E8E3CF, navy line #2E2F5E, red roof #D9483B, wall ochre #E7B24A, moon yellow #F2C230 with orange spots #E8893A, grass green #5DAA3F, pink cheeks #F2A2A0, night wash #3B4377.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Small (about 1/8 of frame height), round head, dot eyes with a white highlight, pink cheek blush, simple dress or shirt, 4-line limbs. Objects (moon, sun, lamp) can have faces with big round eyes. Filipino setting: bahay kubo or simple house, sari-sari store, mango tree, banig, jeepney drawn as a box with circles.
 ## How to draw it in code (Canvas 2D)
 - Paper: fill #E8E3CF, then add 4000 tiny random specks (alpha .04-.08) and a soft vignette (corners 8% darker).

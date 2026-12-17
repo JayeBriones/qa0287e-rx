@@ -14,7 +14,7 @@ A modern adult-swim style sci-fi sitcom cartoon: flat colors, thin wobbly black 
 - Do not copy any existing show's characters, names or designs. No 3D, no anime eyes, no realistic shading.
 ## Palette
 wall sage #9CC9B0, cream #F8E4C8, wood #B4846C, dark green #24543C, teal #249C9C, portal green #5BE35B, hot pink #F45BB0, lime #C6F04A, outline #1A1A1A.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 An original grumpy inventor (bald, goggles, bathrobe) and a nervous kid assistant (helmet, big glasses) — or user's own cast. Filipino twist: a sari-sari store, a kitchen with a rice cooker, a barangay hall; the portal opens to strange worlds.
 ## How to draw it in code (Canvas 2D)
 - Outline boil: draw every outline with ±0.8 px noise re-seeded every 3 frames.

@@ -14,7 +14,7 @@ A playful retro factory cutaway: a cross-section of a machine/building with numb
 - No gradients, no realistic textures, no thin sketchy lines, no dark gloomy tones beyond the navy background.
 ## Palette
 navy #1F2550, cream #F1E6D3, salmon #E98A78, red #D9443A, mustard #E3A93A, teal #2E8C86, outline #1E1E1E.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Tiny workers; for a family story, the "Parol Factory": stations for bamboo, papel de hapon, wiring, light test; a conveyor carrying the parol to a window; a delivery belt bringing Tatay's balikbayan box home.
 ## How to draw it in code (Canvas 2D)
 - Draw rooms as rectangles with thick outlines; pipes as thick rounded polylines with rivet dots.

@@ -14,7 +14,7 @@ Bold pop art: primary-color panels, Ben-Day halftone dots, thick black outlines,
 - No gradients, no soft shadows, no realistic rendering, no muted palettes.
 ## Palette
 red #D9302A, blue #2462A8, yellow #F4C52B, cream #F3EAD3, black #141414, dot pink #F29AA0.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Iconic objects as heroes (a parol, a mango, a jeepney, a pandesal, a rice cooker) and bold comic-style people when needed (thick outlines, halftone skin shading).
 ## How to draw it in code (Canvas 2D)
 - Halftone: fill a shape with a dot grid (8-12 px spacing), dot radius from a tone value; rotate the grid 45°.

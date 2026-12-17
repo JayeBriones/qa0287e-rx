@@ -14,7 +14,7 @@ A carved woodcut/linocut print come to life: bold black areas and white cut line
 - No gradients or soft shading, no full color, no thin vector lines, no photographic detail.
 ## Palette
 ink black #141414, paper #EFE7D6, warm accent #D9643A.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Stocky folk-art figures (round heads, knitted caps, long coats) carved in silhouette with white detail cuts. Filipino scenes: a barrio at night with a church bell tower, a bahay kubo, a family by a lamp, a parol glowing (the one accent).
 ## How to draw it in code (Canvas 2D)
 - Work on a black "block" canvas; "carve" by drawing cream strokes: contour hatching = many parallel offset lines following a shape's outline/direction, widths 2-5 px with tapered ends.

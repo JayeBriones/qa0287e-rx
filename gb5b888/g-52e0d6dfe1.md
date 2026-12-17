@@ -14,7 +14,7 @@ A real classroom chalkboard: dusty white and colored chalk on a dark green board
 - No clean vector lines, no fills, no bright digital colors, no photo textures, no cartoon outlines.
 ## Palette
 board #22423A, smear #2C4F45, chalk white #EDEDE4, orange #E58A3A, yellow #E8D36A, pink #E49AA6, wood #6B4A2E.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Chalk drawings of simple people and objects (a child, a lola, a father with a bag, a parol star, a house, a plane), drawn like a teacher would: outlines with a little hatching.
 ## How to draw it in code (Canvas 2D)
 - Chalk stroke: along a path, stamp many tiny semi-transparent dots/short dashes with random gaps (texture noise), width 6-10 px, alpha .7-.9; skip stamps where a noise value is low to make the broken texture.

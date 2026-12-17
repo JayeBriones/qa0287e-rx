@@ -14,7 +14,7 @@ Flat-pack furniture instruction manual style: isometric black line drawings with
 - No colors other than greys and one yellow, no faces with features, no textures, no perspective (stay isometric).
 ## Palette
 paper #F4F2EE, ink #1A1A1A, grey light #D9D9D9, grey mid #8E8E8E, grey dark #4A4A4A, accent yellow #F2C230.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Faceless family: Migo (small, short hair), Lola (bun), Tatay (cap, backpack). The parol assembled like flat-pack furniture: parts laid out with counts, step-by-step assembly, the finished parol glowing yellow.
 ## How to draw it in code (Canvas 2D)
 - Isometric projection for objects; people drawn as rounded limb segments with joints, no face details.

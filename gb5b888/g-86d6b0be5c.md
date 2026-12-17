@@ -14,7 +14,7 @@ A thermal-imaging camera view: everything rendered in an "iron" heat palette (bl
 - No cartoon outlines, no normal colors except in a deliberate split comparison, no heavy UI.
 ## Palette
 cold #1A0A3A, purple #4B1A8C, magenta #D9366E, orange #F08A24, yellow #FFE45A, hot #FFFFFF, label white #FFFFFF.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 People and animals as warm glowing shapes (Migo, Lola, Tatay arriving warm in the cold night, a sleeping cat), the house at night with warm windows, the parol as the hottest bright spot; the hug as two warm shapes merging.
 ## How to draw it in code (Canvas 2D or three.js)
 - Render a grayscale "temperature" image (shapes with blurred radial gradients for heat), then map each pixel through a 256-color iron palette (lookup table) using getImageData, or a shader.

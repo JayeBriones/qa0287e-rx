@@ -14,7 +14,7 @@ Bold pictogram/infographic animation: solid flat colour fields (teal, coral red,
 - No realistic textures, no gradients, no detailed characters, no hand-drawn wobble.
 ## Palette
 teal #1E8A72, coral #E0614A, navy #2A3060, blue #2F55A8, cream #F3EBDD, yellow #F2C230, white #FFFFFF.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Pictogram people (circle head, rounded body, no face details); objects as icons: jeepney, parol, plane, house, umbrella, door, gift box.
 ## How to draw it in code (Canvas 2D)
 - Pattern: a grid of 120-160 px tiles, each with a random motif drawn in a tone 8-12% lighter/darker than the background.

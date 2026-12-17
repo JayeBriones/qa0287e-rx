@@ -15,7 +15,7 @@ A night world drawn entirely with tiny glowing points of light like fireflies: f
 - No solid shapes, no outlines, no bright backgrounds, no UI.
 ## Palette
 bg #060A06, mist #1A2A1A, firefly #E8F2A0, green #B8D86A, gold #F2C860.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Migo and the parol made of fireflies; Tatay far away as a dim cluster; the parol lighting up as a swarm forming a star; final hug as two firefly figures merging into one glow.
 ## How to draw it in code (Canvas 2D)
 - Sample target points from shapes (draw shape to offscreen canvas, pick random pixels inside/along edges).

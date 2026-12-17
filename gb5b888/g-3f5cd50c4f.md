@@ -14,7 +14,7 @@ A 1960s spy-movie title sequence: torn and cut paper silhouettes, bold condensed
 - No gradients, no 3D, no detailed faces, no modern UI, no photos.
 ## Palette
 mustard #E0A52A, red #D0452C, black #161414, cream #EDE3CF, window yellow #F2C14E, grey #4A4644.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Migo as a small silhouette with a cap; Lola with a bun and shawl; Tatay as the "agent" in a cap and jacket with a balikbayan box; a parol as the glowing "secret". Barrio rooftops and a jeepney as flat shapes.
 ## How to draw it in code (Canvas 2D)
 - Paper shapes: polygons with jittered edges (add small noise to each vertex), flat fill, 1 px darker cut-edge line, soft 3 px offset shadow at alpha .25.

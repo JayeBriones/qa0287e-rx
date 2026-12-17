@@ -14,7 +14,7 @@ A clean whiteboard explainer: hand-drawn marker lines appear stroke by stroke wh
 - No colored fills or shading, no textures besides the board, no cartoon characters with detailed faces, no fonts that look typed (use handwriting).
 ## Palette
 board #F3F2EF, ghost #E2E1DD, black #2A2A2A, accent orange #E06A45, accent blue #3A6FD8.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Simple line people (stick or outline figures) and objects drawn as clean icons: a house, a parol star, a plane, a door, a calendar. Emotion through simple faces (dots and a curve).
 ## How to draw it in code (Canvas 2D)
 - Store each drawing as polylines; reveal by drawing a growing fraction of the total path length (setLineDash trick or partial point lists).

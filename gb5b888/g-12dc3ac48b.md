@@ -15,7 +15,7 @@ A 1930s black-and-white "rubber hose" cartoon: bouncy objects with faces, pie-cu
 - Do not imitate famous cartoon characters (no Mickey-, Felix-, Bendy- or Cuphead-like mice or cats). Prefer living objects (palayok, tabo, rice cooker, parol) and original people/animals with their own shapes.
 ## Palette
 black #0C0C0C, dark grey #3C3C3C, mid #6C6C6C, light #9C9C9C, paper white #E8E6DE, sepia tint #84846C (overall multiply).
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Anthropomorphic objects and animals: a coffee cup, a pan, a sugar cube, an alarm clock, a cat. Filipino twist: a palayok, a tabo, a jeepney, a pan de sal, a rice cooker as cartoon characters.
 ## How to draw it in code (Canvas 2D)
 - Outline: stroke width 5-6 px black, lineJoin round. Fills in flat greys.

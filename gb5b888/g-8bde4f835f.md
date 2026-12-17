@@ -14,7 +14,7 @@ A white architectural model of a town/city (all buildings in matte white/beige) 
 - No textures or colors on the model except projected light, no cartoon outlines, no heavy UI.
 ## Palette
 model #D9D2C6, shadow #6E6A64, backdrop #0E0E10, orange #F2A03A, blue gradient #1E4FD8→#9CC8FF, text #F0F0F0.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 No characters: the barrio as a white model; the house with the parol glows warm; Tatay's route lights up building by building from the port to the house; final shot with all homes glowing with parols.
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D and say so. (boxes with MeshStandardMaterial white, soft shadows/AO; projected colors via emissive or per-building color changes). 2D fallback: isometric white blocks with shadows and color overlays.

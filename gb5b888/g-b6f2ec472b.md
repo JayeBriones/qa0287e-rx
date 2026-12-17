@@ -14,7 +14,7 @@ A LiDAR point-cloud documentary: landscapes appear as millions of glowing points
 - No cartoon illustrations, no flat UI cards, no saturated colors besides amber accent.
 ## Palette
 black #050607, points green-white #CFE8C0 / #6F9A6A, terrain grey #B9B4AA, shade #6E6A62, amber #F2B33A, text #E8E8E8.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 No characters: survey of the barrio at night as a point cloud; remove the trees to reveal the old path from the sea to the house (Tatay's way home) traced in amber; the house where the parol is (a bright point cluster).
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D and say so. (THREE.Points with height-based colors; terrain as a displaced plane with MeshStandardMaterial; amber lines as Line2). 2D fallback: project generated 3D points to screen with depth-sorted small dots.

@@ -14,7 +14,7 @@ A tabletop stop-motion-like film made of plastic toy bricks: shiny bricks with s
 - No brand names or logos on studs, no copies of real minifigures or sets, no cartoon outlines, no flat 2D shapes.
 ## Palette
 brick red #C8241C, white #F2F2EE, yellow #F5C518, blue #1E64C8, green baseplate #3FA34D, dark grey #5B5F63, black #1C1C1C, table wood #B08A64.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 A brick-built hero (e.g. a boy built from bricks with a printed smile) and brick versions of Lola and Tatay. Builds: a bahay kubo from brown/tan bricks, a jeepney from bricks, a parol made of transparent yellow bricks that lights up.
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D (isometric projection, depth-sorted shapes, painted shadows) and say so.

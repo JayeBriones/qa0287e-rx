@@ -14,7 +14,7 @@ A friendly isometric world map infographic: a big isometric landscape (fields, t
 - No perspective camera, no outlines, no gradients, no dark palettes.
 ## Palette
 grass #78B05A, dark green #4E8C46, tree #3E7C3A, path #E3C79A, soil #A9744F, roof red #D2483C, water #4C8FD6, sand #EADBB8, building beige #E6D3B3, text #2A2A2A.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Tiny people (2-4% of frame) and vehicles (jeepney, truck, boat, plane). Story as a journey map: Tatay's route from abroad to the barrio, Migo's house, the parol at the window.
 ## How to draw it in code (Canvas 2D)
 - Iso projection as in other iso styles; depth sort objects.

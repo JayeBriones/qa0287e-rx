@@ -16,7 +16,7 @@ Real neon signs at night on a dark, rainy city wall: glowing glass tubes in pink
 - No flat vector look without glow, no daylight, no filled shapes (only tubes), no clean white background.
 ## Palette
 wall #15161C, brick #22232B, cyan #45F0E0, pink #FF4FA8, yellow #F7E35A, red #FF4A3D, blue #5AA7FF, violet #B46BFF.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Animals and objects as neon line drawings (a cat walking along a sign, a fish, a parol star, a jeepney outline), and neon Tagalog lettering (e.g. "Maligayang Pasko", "Sari-sari").
 ## How to draw it in code (Canvas 2D)
 - Tube: stroke the path 3 times: wide (24 px) color at alpha .15 with shadowBlur 40; medium (10 px) color at alpha .6; thin (4 px) near-white core.

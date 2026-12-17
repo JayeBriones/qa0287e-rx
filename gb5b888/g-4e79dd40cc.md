@@ -19,7 +19,7 @@ Keep the cream paper as the base but lay pale indigo/blue-grey washes (#6F7FA6 t
 - No blob figures: people have painted heads, hair, clothes folds and hands, drawn with wash layers plus a few thin brown lines.
 ## Palette
 paper #ECE6D2, earth #D9A27A, terracotta sun #D9573B, sage #8FAF8A, leaf green #5D8C5A, deep green #2F6A4A, sky grey-blue #9FB3C2, brown line #5A3A2A.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 Figures are small in wide shots (1/10 of frame); close-ups are allowed but must stay painterly (wash layers, soft edges, a few thin brown lines for eyes, hair and hands). Filipino setting: rice fields, nipa hut, coconut palms, carabao, river.
 ## How to draw it in code (Canvas 2D)
 - Wash: build a wobbly polygon, fill at alpha .25-.4 several times with slight offsets (3-6 layers), then stroke the same path with the same color at alpha .35 and width 3 to make the darker rim. Use globalCompositeOperation "multiply" so overlaps darken.

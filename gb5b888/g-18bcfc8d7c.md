@@ -14,7 +14,7 @@ A real pen plotter machine drawing on paper, filmed close: the black plotter car
 - No flat digital overlays that are not drawn by the pen, no dark scenes, no cartoon characters.
 ## Palette
 paper #EFE7D6, contour brown #7A4A33, ink black #1E1E1E, red #D9302A, machine black #1A1A1C, rail metal #9EA3A8.
-## Characters
+## Characters (example only: always use the user's own story, people, product and topic; never add these example characters or the parol unless the user's idea has them)
 No characters: the story is drawn as a map and charts — the barrio's contour map, a dashed route of Tatay's journey, a line chart of days until Christmas, the parol drawn as a single red outline at the end, big red numbers.
 ## How to draw it in code
 If three.js is available (npm "three" or a CDN), build it in real 3D with three.js. If not, fake it convincingly in Canvas 2D (isometric/axonometric projection, depth-sorted shapes, painted shadows) and say so.
