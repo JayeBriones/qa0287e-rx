@@ -10,6 +10,7 @@ Real neon signs at night on a dark, rainy city wall: glowing glass tubes in pink
 3. Strong bloom/glow halos that light the wall around the sign; slight color spill.
 4. Flicker: tubes switch on segment by segment with short buzzes/flickers.
 5. Atmosphere: rain streaks, wet ground reflections, faint haze.
+7. Each sign switches on fully within 0.5 s of the words it shows (a quick flicker, then steady); never leave letters dark or half-lit while they are on screen, so every word reads clearly. Keep the whole sign inside the frame when it is being read.
 ## Never
 - No flat vector look without glow, no daylight, no filled shapes (only tubes), no clean white background.
 ## Palette
