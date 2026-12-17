@@ -1,0 +1,77 @@
+{
+ "note": "Short crowd and human sounds that code cannot make convincingly. Use only when a scene clearly shows or mentions the sound; keep 15-20 dB or more below the voice; never as constant ambience.",
+ "sounds": [
+  {
+   "id": "laugh_close",
+   "file": "s-3696e47a.mp3",
+   "seconds": 2.6,
+   "sound": "Small group of friends giggling together, close (no words)",
+   "license": "CC0",
+   "source": "OpenGameArt \"group giggling\" by AuraVoice",
+   "source_url": "https://opengameart.org/content/group-giggling"
+  },
+  {
+   "id": "laugh_close_long",
+   "file": "s-5ccc38b4.mp3",
+   "seconds": 5.4,
+   "sound": "Longer group giggling, close (no words)",
+   "license": "CC0",
+   "source": "OpenGameArt \"group giggling\"",
+   "source_url": "https://opengameart.org/content/group-giggling"
+  },
+  {
+   "id": "laugh_crowd",
+   "file": "s-d029a87a.mp3",
+   "seconds": 6.1,
+   "sound": "Many people laughing together, room/audience (use low-passed and quiet for \"distant\")",
+   "license": "Public domain",
+   "source": "Wikimedia Commons \"Lachkonserve 1.ogg\"",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lachkonserve_1.ogg"
+  },
+  {
+   "id": "kids_playground",
+   "file": "s-149440f5.mp3",
+   "seconds": 5,
+   "sound": "Children playing and shouting at a playground, outdoors",
+   "license": "CC0",
+   "source": "Wikimedia Commons \"209901 foongaz city-playground-boxhagenerplatz-berlin.wav\"",
+   "source_url": "https://commons.wikimedia.org/wiki/File:209901_foongaz_city-playground-boxhagenerplatz-berlin.wav"
+  },
+  {
+   "id": "classroom_murmur",
+   "file": "s-3c051723.mp3",
+   "seconds": 6,
+   "sound": "Indoor classroom murmur, indistinct voices",
+   "license": "Public domain",
+   "source": "Wikimedia Commons \"Ambient classroom mono.ogg\"",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ambient_classroom_mono.ogg"
+  },
+  {
+   "id": "applause_cheer",
+   "file": "s-b9df0fd8.mp3",
+   "seconds": 5,
+   "sound": "Small group clapping with a short cheer",
+   "license": "Public domain",
+   "source": "Wikimedia Commons \"Clapping hurray (cropped).oga\"",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clapping_hurray_(cropped).oga"
+  },
+  {
+   "id": "cheer_short",
+   "file": "s-0b4cb4d2.mp3",
+   "seconds": 3.6,
+   "sound": "Short \"hurray\" cheer from a small group",
+   "license": "Public domain",
+   "source": "Wikimedia Commons \"Hurray.ogg\"",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hurray.ogg"
+  },
+  {
+   "id": "rooster",
+   "file": "s-d90a0c91.mp3",
+   "seconds": 4.5,
+   "sound": "Rooster crowing, morning",
+   "license": "Public domain",
+   "source": "Wikimedia Commons \"Medium rooster crowing.ogg\"",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Medium_rooster_crowing.ogg"
+  }
+ ]
+}
