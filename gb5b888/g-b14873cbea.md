@@ -11,6 +11,7 @@ Real neon signs at night on a dark, rainy city wall: glowing glass tubes in pink
 4. Flicker: tubes switch on segment by segment with short buzzes/flickers.
 5. Atmosphere: rain streaks, wet ground reflections, faint haze.
 7. Each sign switches on fully within 0.5 s of the words it shows (a quick flicker, then steady); never leave letters dark or half-lit while they are on screen, so every word reads clearly. Keep the whole sign inside the frame when it is being read.
+8. Letters must spell correctly: render words with a real rounded monoline font (e.g. canvas text in "Quicksand", "Comfortaa" or "Varela Round", stroked thick with the glow layers), not hand-built letter paths; check every lit word in your stills (B must not look like P, R must be complete).
 ## Never
 - No flat vector look without glow, no daylight, no filled shapes (only tubes), no clean white background.
 ## Palette
